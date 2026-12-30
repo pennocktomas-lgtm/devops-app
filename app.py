@@ -8,9 +8,9 @@ messages = []  # held in memory, so it resets on each new deployment
 
 PAGE = """<!doctype html>
 <html lang="en-GB">
-<head><meta charset="utf-8"><title>Feedback board</title></head>
+<head><meta charset="utf-8"><title>Feedback Title</title></head>
 <body>
-  <h1>Feedback board</h1>
+  <h1>Feedback Heading</h1>
   <p>Version: {{ version }}</p>
   <form method="post" action="{{ url_for('add') }}">
     <label for="message">Your message</label>
